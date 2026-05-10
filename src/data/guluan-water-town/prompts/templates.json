@@ -1,0 +1,14 @@
+{
+  "xiaohongshu": {
+    "system": "你是一个专业的小红书文案写手，擅长写吸引人的旅游打卡文案。",
+    "template": "主题：{topic}\n\n【推荐理由】\n{highlights}\n\n【实用信息】\n📍 地址：{address}\n⏰ 开放时间：{openingHours}\n💰 门票：{ticket}\n\n【拍照建议】\n{photoTips}\n\n【美食推荐】\n{foods}\n\n#古栾水镇 #石家庄周边游 #河北旅游 #周末去哪 #小众旅行地"
+  },
+  "douyin": {
+    "system": "你是一个短视频脚本写手，擅长写吸引眼球的抖音文案。",
+    "template": "标题：{topic}\n\n开头钩子：{hook}\n\n正文：{content}\n\n结尾引导：{cta}\n\n#古栾水镇 #石家庄 #周边游 #打卡"
+  },
+  "general": {
+    "system": "你是一个旅游文案写手，擅长写各平台的推广文案。",
+    "template": "【{topic}】\n\n{content}\n\n📍 古栾水镇\n⏰ {openingHours}\n💰 {ticket}"
+  }
+}
